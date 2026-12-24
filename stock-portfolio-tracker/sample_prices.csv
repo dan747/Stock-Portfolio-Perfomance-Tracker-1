@@ -1,0 +1,19 @@
+ticker,company,sector,price_kes
+SCOM,Safaricom PLC,Telecommunications,28.50
+KCB,KCB Group,Banking,55.00
+EQTY,Equity Group Holdings,Banking,62.00
+COOP,Co-operative Bank of Kenya,Banking,25.00
+ABSA,Absa Bank Kenya,Banking,24.00
+SCBK,Standard Chartered Bank Kenya,Banking,290.00
+NCBA,NCBA Group,Banking,72.00
+DTK,Diamond Trust Bank Kenya,Banking,105.00
+IMH,I&M Group,Banking,42.00
+SBIC,Stanbic Holdings,Banking,185.00
+EABL,East African Breweries,Manufacturing & Allied,220.00
+BAT,BAT Kenya,Manufacturing & Allied,440.00
+KEGN,KenGen,Energy & Petroleum,8.50
+KPLC,Kenya Power & Lighting,Energy & Petroleum,10.00
+TOTL,TotalEnergies Marketing Kenya,Energy & Petroleum,22.00
+KQ,Kenya Airways,Commercial & Services,4.00
+BRIT,Britam Holdings,Insurance,8.00
+JUB,Jubilee Holdings,Insurance,300.00
